@@ -5,7 +5,7 @@ description = ""
 requires-python = ">=3.11,<4.0"
 dependencies = [
     "fastapi==0.165.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
     "pydantic==2.14.4",
     "typing-extensions==4.16.0",
     "python-dotenv==1.2.4",
