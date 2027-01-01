@@ -14,7 +14,7 @@ dependencies = [
     "weaviate-client==4.25.1",
     "packaging>=26.4",
     "pacmap==0.9.1",
-    "umap-learn==0.6.0",
+    "umap-learn==0.6.1",
     "trimap==1.2.0",
     "hdbscan==0.8.44",
 ]
